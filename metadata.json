@@ -1,0 +1,6 @@
+{
+  "name": "Clasificador de Residuos Ecológico",
+  "description": "Escanea y clasifica desechos mediante tu cámara y encuentra puntos o consejos de reciclaje cercanos en tiempo real.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
